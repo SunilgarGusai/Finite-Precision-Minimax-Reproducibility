@@ -1,0 +1,15 @@
+{
+  ".gitignore": "18bc3ae74fd446c9d6f311a129e4f95aba146f10432f0ccbd8dc1543753dd36c",
+  "adaptive_bounds.py": "c10fc3a5c07d0cd7820712feaf33ab53e96ad8a24aad0e72dc8d8f4676e7f350",
+  "data/adaptive_bounds.json": "7c94701aa91eec7e882ecf65bfa49bdd8bd41b32067928db89ba77f9f28d1185",
+  "data/dense_proofs.json.gz": "d85f00f2836f9e0d5bf6f46857969d1e315365ab30211849329ea3c30317bb49",
+  "data/final_brackets.json": "d23e6aaf170b10e4d0d64cc5880c1a09b7a8a4f21bbc32cc695c4792353aa0d5",
+  "data/tight_proofs.json.gz": "02ddd98332afcbbf42be4915357c2edd791fd98e58005ea5be5b72469d1be790",
+  "docs/banner.svg": "3c0909ae084c1a12252777940579810f84a534fa35dbd5721f567e675c144465",
+  "dual_checker.py": "8fa79295fb9f274793d2bd6f3bbcee2862ee4577cff59d11a42101448c75dbc0",
+  "rational_oracle.py": "2167c2467836c2287d0e9b10d1a1de5f0d4d9b8b68f833fdcd1859a22ca00302",
+  "README.md": "45f21ddb6aeda6d299710d4000be42e5778712b682104b885c2b105a970f7f00",
+  "reproduce.py": "cfc27d80f1a3fa44e9c95f4f91a8a7089e11a02a678644d57d979f52cbb8e5c5",
+  "requirements.txt": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+  "verify_certificates.py": "370a54f0026ebf3926427695529c398cd9e128895bdabaf02f86d4b66694a03f"
+}
