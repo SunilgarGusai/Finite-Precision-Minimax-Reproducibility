@@ -24,4 +24,15 @@ OpenAI ChatGPT substantially assisted in mathematical reasoning, literature scre
 
 ## Citation
 
-Use the manuscript title and repository revision consulted. Author and publication details will be supplied when confirmed.
+Use the manuscript title and repository revision consulted. Manuscript authors: Sunilgar L. Gusai and Manoharsinh R. Jadeja. Cite the repository revision consulted; journal publication details are not yet assigned.
+
+
+## Extended verification companion
+
+The following curated archives extend the earlier public snapshot. Extract each archive into its own writable folder and follow the included README. Every archive contains a SHA-256 manifest. Finite checks and computational replay supplement, rather than replace, independent mathematical review. The original repository revision remains available.
+
+| Evidence archive | Scientific scope | Main verification command |
+|---|---|---|
+| [complete-minimax-certificates.zip](reproducibility/complete-minimax-certificates.zip) | 30 complete brackets and 90 continuous error enclosures | python verify_all.py |
+
+No manuscript drafts or private working materials are distributed. The archives contain only research-facing data and verification programs. No acceptance or independent priority clearance is asserted.
